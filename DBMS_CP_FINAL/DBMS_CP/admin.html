@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Paper Management - Admin</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body data-page="admin">
+  <div class="app-container">
+    <aside class="sidebar-shell">
+      <div class="brand-panel glass-card">
+        <div class="brand-pill">ADM</div>
+        <div>
+          <h2>Admin Console</h2>
+          <p class="small-note">Full visibility into system health and audit activity.</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar glass-card">
+        <div class="page-banner">
+          <div>
+            <h1>Administrator Console</h1>
+            <p class="small-note">Monitor users, papers, reviews, and audit activity across the system.</p>
+          </div>
+          <div>
+            <button class="secondary" id="logoutBtn">Logout</button>
+          </div>
+        </div>
+      </header>
+
+      <section class="content-area">
+        <div class="page-shell">
+          <div class="info-panel card glass-card">
+            <div>
+              <h2>Admin overview</h2>
+              <p class="small-note">Use this console to inspect system health and verify workflow compliance.</p>
+            </div>
+            <div class="accent-badge">Audit-ready dashboard</div>
+          </div>
+
+          <div class="card glass-card" id="summaryCards"></div>
+
+          <div class="card glass-card">
+            <h2>Registered Users</h2>
+            <div id="usersTable" class="table-wrapper"></div>
+          </div>
+
+          <div class="card glass-card">
+            <h2>Paper Overview</h2>
+            <div id="papersTable" class="table-wrapper"></div>
+          </div>
+
+          <div class="card glass-card">
+            <h2>Recent Audit Events</h2>
+            <div id="auditTable" class="table-wrapper"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

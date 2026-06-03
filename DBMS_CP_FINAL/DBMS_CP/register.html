@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Paper Management - Register</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body data-page="register">
+  <div class="app-container">
+    <aside class="sidebar-shell">
+      <div class="brand-panel glass-card">
+        <div class="brand-pill">R</div>
+        <div>
+          <h2>Create Account</h2>
+          <p class="small-note">Join as Author, Reviewer, or Editor.</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar glass-card">
+        <div class="page-banner">
+          <div>
+            <h1>Register</h1>
+            <p class="small-note">Set up your research workspace account in seconds.</p>
+          </div>
+          <div>
+            <a href="/login.html"><button class="secondary">Back to Login</button></a>
+          </div>
+        </div>
+      </header>
+
+      <section class="content-area">
+        <div class="page-shell">
+          <div class="card glass-card">
+            <h2>Account Details</h2>
+            <form id="registerForm" class="form-grid">
+              <div class="input-group">
+                <label for="firstName">First Name</label>
+                <input id="firstName" name="firstName" type="text" placeholder="Jane" required />
+              </div>
+              <div class="input-group">
+                <label for="lastName">Last Name</label>
+                <input id="lastName" name="lastName" type="text" placeholder="Doe" required />
+              </div>
+              <div class="input-group">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="jane.doe@example.com" required />
+              </div>
+              <div class="input-group">
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password" placeholder="••••••••" required />
+              </div>
+              <div class="input-group">
+                <label for="role">Role</label>
+                <select id="role" name="role" required>
+                  <option value="Author">Author</option>
+                  <option value="Reviewer">Reviewer</option>
+                  <option value="Editor">Editor</option>
+                </select>
+              </div>
+              <div class="input-group">
+                <label for="affiliation">Affiliation</label>
+                <input id="affiliation" name="affiliation" type="text" placeholder="University / Institution" />
+              </div>
+
+              <div id="authorFields" class="input-group role-fields">
+                <label for="expertiseArea">Author Expertise</label>
+                <input id="expertiseArea" name="expertiseArea" type="text" placeholder="AI, Systems, Data Science" />
+              </div>
+
+              <div id="reviewerFields" class="input-group role-fields hidden">
+                <label for="assignedDomain">Reviewer Domain</label>
+                <input id="assignedDomain" name="assignedDomain" type="text" placeholder="Machine Learning, Security" />
+                <label for="reviewerExpertise">Reviewer Expertise</label>
+                <input id="reviewerExpertise" name="reviewerExpertise" type="text" placeholder="AI, Databases, Networks" />
+              </div>
+
+              <div id="editorFields" class="input-group role-fields hidden">
+                <label for="editorialLevel">Editorial Level</label>
+                <input id="editorialLevel" name="editorialLevel" type="text" placeholder="Senior Editor, Section Lead" />
+              </div>
+
+              <div class="input-group" style="align-items: flex-end;">
+                <button type="submit">Create Account</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

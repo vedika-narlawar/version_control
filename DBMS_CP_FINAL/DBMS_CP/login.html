@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Paper Management - Login</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body data-page="login">
+  <div class="app-container">
+    <aside class="sidebar-shell">
+      <div class="brand-panel glass-card">
+        <div class="brand-pill">RP</div>
+        <div>
+          <h2>Research Paper Suite</h2>
+          <p class="small-note">Premium research workflow with version intelligence.</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar glass-card">
+        <div>
+          <p class="eyebrow">Welcome back</p>
+          <h1>Research Paper Management</h1>
+        </div>
+      </header>
+
+      <section class="content-area">
+        <div class="page-shell">
+          <div class="card hero-card glass-card">
+            <h1>Research Paper Management System</h1>
+
+            <form id="loginForm" class="form-grid">
+              <div class="input-group">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="input-group">
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password" placeholder="••••••••" required />
+              </div>
+
+              <div class="input-group">
+                <label for="role">Role</label>
+                <select id="role" name="role">
+                  <option value="Author">Author</option>
+                  <option value="Reviewer">Reviewer</option>
+                  <option value="Editor">Editor</option>
+                  <option value="Admin">Admin</option>
+                </select>
+                <p class="small-note">Role is auto-validated from your account. Select it if you know it.</p>
+              </div>
+
+              <div class="input-group">
+                <button type="submit">Sign In</button>
+              </div>
+            </form>
+            <p class="aux-link">New here? <a href="/register.html">Create an account</a>.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Author Dashboard</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body data-page="author">
+  <div class="app-container">
+    <aside class="sidebar-shell">
+      <div class="brand-panel glass-card">
+        <div class="brand-pill">A</div>
+        <div>
+          <h2>Author Hub</h2>
+          <p class="small-note">Manage your submissions and version history with clarity.</p>
+        </div>
+      </div>
+      <div class="sidebar glass-card">
+        <a class="active" href="author.html">My Papers</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar glass-card">
+        <div class="page-banner">
+          <div>
+            <h1>Author Dashboard</h1>
+            <p class="small-note">Manage paper versions, submit drafts, and inspect reviews.</p>
+          </div>
+          <div>
+            <button class="secondary" id="logoutBtn">Logout</button>
+          </div>
+        </div>
+      </header>
+
+      <section class="content-area">
+        <div class="page-shell">
+          <div class="info-panel card glass-card">
+            <div>
+              <h2>Author workspace</h2>
+              <p class="small-note">Create papers, add draft versions, submit them for review, and follow every workflow event from one place.</p>
+            </div>
+            <div class="accent-badge">Tip: store a PDF path inside this project so reviewers can open it directly.</div>
+          </div>
+
+          <div class="card glass-card">
+            <h2>Create a New Paper</h2>
+            <form id="createPaperForm" class="form-grid">
+              <div class="input-group">
+                <label for="paperTitle">Paper Title</label>
+                <input id="paperTitle" type="text" placeholder="Adaptive Query Planning for Distributed Systems" required />
+              </div>
+              <div class="input-group">
+                <label for="paperDomain">Domain</label>
+                <input id="paperDomain" type="text" placeholder="Databases, AI, Networks" required />
+              </div>
+              <div class="input-group" style="grid-column: 1 / -1;">
+                <label for="paperAbstract">Abstract</label>
+                <textarea id="paperAbstract" rows="4" placeholder="Summarize the research problem, method, and findings." required></textarea>
+              </div>
+              <div class="input-group" style="grid-column: 1 / -1;">
+                <label for="paperPdf">Upload Initial Document</label>
+                <input id="paperPdf" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required />
+                <p class="small-note">Choose the actual paper file from your system. PDF, DOC, and DOCX are accepted.</p>
+              </div>
+              <div class="input-group" style="align-items: flex-end;">
+                <button type="submit">Create Paper</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card glass-card">
+            <h2>Create a New Version</h2>
+            <form id="createVersionForm" class="form-grid">
+              <div class="input-group">
+                <label for="paperSelect">Select Paper</label>
+                <select id="paperSelect" required></select>
+                <p id="paperSelectHint" class="small-note">Select one of your papers to create another draft version.</p>
+              </div>
+              <div class="input-group">
+                <label for="versionPdf">Upload Updated Document</label>
+                <input id="versionPdf" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required />
+              </div>
+              <div class="input-group" style="align-items: flex-end;">
+                <button type="submit">Create Version</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card glass-card">
+            <h2>My Papers and Versions</h2>
+            <div id="papersContainer"></div>
+          </div>
+
+          <div class="card glass-card">
+            <h2>Audit Log</h2>
+            <div id="auditContainer"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

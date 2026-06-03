@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editor Dashboard</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body data-page="editor">
+  <div class="app-container">
+    <aside class="sidebar-shell">
+      <div class="brand-panel glass-card">
+        <div class="brand-pill">E</div>
+        <div>
+          <h2>Editor Hub</h2>
+          <p class="small-note">Manage approvals and finalize accepted versions.</p>
+        </div>
+      </div>
+      <div class="sidebar glass-card">
+        <a class="active" href="editor.html">My Approvals</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar glass-card">
+        <div class="page-banner">
+          <div>
+            <h1>Editor Dashboard</h1>
+            <p class="small-note">Inspect the claimed reviewer feedback and approve or reject only after a review is completed.</p>
+          </div>
+          <div>
+            <button class="secondary" id="logoutBtn">Logout</button>
+          </div>
+        </div>
+      </header>
+
+      <section class="content-area">
+        <div class="page-shell">
+          <div class="info-panel card glass-card">
+            <div>
+              <h2>Editor workflow</h2>
+              <p class="small-note">Every paper here already has a completed review, so you can read the document, inspect the review, and record the final decision.</p>
+            </div>
+            <div class="accent-badge">Tip: preview the stored paper file before deciding.</div>
+          </div>
+
+          <div class="card glass-card">
+            <h2>Pending Approval</h2>
+            <div id="approvalsContainer"></div>
+          </div>
+
+          <div class="card glass-card">
+            <h2>Audit Log</h2>
+            <div id="auditContainer"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

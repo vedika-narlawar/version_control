@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reviewer Dashboard</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body data-page="reviewer">
+  <div class="app-container">
+    <aside class="sidebar-shell">
+      <div class="brand-panel glass-card">
+        <div class="brand-pill">R</div>
+        <div>
+          <h2>Reviewer Hub</h2>
+          <p class="small-note">Stay on top of incoming reviews and deadlines.</p>
+        </div>
+      </div>
+      <div class="sidebar glass-card">
+        <a class="active" href="reviewer.html">My Reviews</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar glass-card">
+        <div class="page-banner">
+          <div>
+            <h1>Reviewer Dashboard</h1>
+            <p class="small-note">Accept a matching paper first, then review only the paper you claimed.</p>
+          </div>
+          <div>
+            <button class="secondary" id="logoutBtn">Logout</button>
+          </div>
+        </div>
+      </header>
+
+      <section class="content-area">
+        <div class="page-shell">
+          <div class="info-panel card glass-card">
+            <div>
+              <h2>Reviewer workflow</h2>
+              <p class="small-note">Available papers are filtered by your assigned domain. The first reviewer who accepts a paper becomes its reviewer.</p>
+            </div>
+            <div class="accent-badge">Tip: open the preview before submitting feedback.</div>
+          </div>
+
+          <div class="card glass-card">
+            <h2>Available Review Requests</h2>
+            <div id="availableAssignmentsContainer"></div>
+          </div>
+
+          <div class="card glass-card">
+            <h2>My Claimed Reviews</h2>
+            <div id="assignmentsContainer"></div>
+          </div>
+
+          <div class="card glass-card">
+            <h2>Audit Log</h2>
+            <div id="auditContainer"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
